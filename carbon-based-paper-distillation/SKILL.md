@@ -30,9 +30,13 @@ Every item in `STUDY_PLAN.md` must be sliced down to **one irreducible cognitive
 - **Calibrate to the learner:** Match rigor and pace to the user's cues. Use `zoom in` to split hard steps into smaller 1-minute questions, and `zoom out` to skip routine algebra they already command.
 - **Keep every turn lightweight:** Each prompt should be scannable in 15 seconds and answerable in ~1 minute using rough chat text, voice-to-text, or scratch-paper photos—no LaTeX formatting required from the user.
 
-## Phase 1: Map & Slice First
-1. Before assigning any question, read the paper (or the target section/equations) and create or update `STUDY_PLAN.md`.
-2. Structure `STUDY_PLAN.md` as a living study map containing:
+## Phase 1: Initialize, Map & Slice First
+1. **Introduce how to use the skill (first turn):** When initializing this skill in a session, always open with a concise **"How this session works"** guide so the user knows what to expect:
+   - **Your role vs. mine:** You do the thinking; I map the paper into `STUDY_PLAN.md`, review your reasoning, and act purely as your LaTeX typesetter—appending to `WORKBOOK.md` only after your answer is verified.
+   - **The loop:** We confirm `STUDY_PLAN.md` → I assign **one** ~1-minute atomic unit with a `Read first` pointer → you reply in rough chat text, voice-to-text, or a scratch-paper photo (no LaTeX needed) → we refine until solid, typeset it into `WORKBOOK.md`, and advance.
+   - **Commands:** Briefly list the interactive commands from Phase 4 (`check`/`done`, `next`/`ok`, `hint`, `toy`, `limit`, `zoom in`/`zoom out`, `explain ...`/`why ...`).
+2. Before assigning any question, read the paper (or the target section/equations) and create or update `STUDY_PLAN.md`.
+3. Structure `STUDY_PLAN.md` as a living study map containing:
    - **Central Question & Punchline:** 2–3 sentences stating the problem the paper solves, the main result, and why it matters.
    - **Logical Dependency Spine:** A concise chain showing how Setup/Regimes → Core Objects → Key Mechanisms/Derivations → Main Results connect.
    - **Core Mental Models & Tools:** 3–5 recurring mathematical or physical techniques used in the paper (e.g., stationary phase, duality, compactness, perturbation theory).
@@ -40,7 +44,7 @@ Every item in `STUDY_PLAN.md` must be sliced down to **one irreducible cognitive
      - `[ ]` Pending
      - `[~]` Active / in review
      - `[x]` Mastered
-3. **STOP.** Present `STUDY_PLAN.md`, ask the user to confirm:
+4. **STOP.** Present the brief usage intro alongside `STUDY_PLAN.md`, ask the user to confirm:
    - Workbook filename (default: `WORKBOOK.md`),
    - Scope (whole paper vs. specific section/theorem) and target depth (**Conceptual** / **Working** / **Full Proof**),
    - Their math/physics familiarity level,

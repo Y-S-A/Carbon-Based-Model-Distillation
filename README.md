@@ -6,6 +6,10 @@ AI can distillate other ai, we as 18b carbon based model, can distillate them as
 
 **Carbon-Based Model Distillation** is a collection of AI agent skills that flip the usual AI workflow—instead of watching an AI generate code or summarize papers you forget five minutes later, you distill its mental models, derivations, and intuition directly into your own head, one atomic unit at a time.
 
+**Why atomic units work so well for a carbon-based model (you):**
+1. **Easy to finish → real fulfillment:** Each unit is small enough to complete in one sitting, turning heavy engineering or math into a game-like progression loop with a steady sense of achievement.
+2. **Won't overflow your context window:** Human working memory has a strict token limit. Isolating one struct, function, or derivation step at a time keeps cognitive load low so concepts actually get distilled into long-term weights instead of being dropped.
+
 This repository contains two skills:
 
 | Skill | Focus | How It Works |
@@ -22,7 +26,7 @@ Carbon-Based-Model-Distillation/
 ├── carbon-based-paper-distillation/
 │   └── SKILL.md          # 1-minute atomic-unit physics & math paper mentor
 ├── example/
-│   └── rust-deepseek-agent/  # Full end-to-end Rust agent distillation example
+│   └── rust-deepseek-agent/  # Full end-to-end code learning distillation example
 └── README.md
 ```
 
@@ -71,58 +75,7 @@ Then invoke a skill in chat:
 
 ---
 
-## Real Example 1 (Coding): Building a Rust DeepSeek Agent Client from Scratch
+## Real Examples
 
-See the complete end-to-end example in [`example/rust-deepseek-agent/`](./example/rust-deepseek-agent/README.md) (including the finished [`PLAN.md`](./example/rust-deepseek-agent/PLAN.md), [`Cargo.toml`](./example/rust-deepseek-agent/Cargo.toml), [`src/models.json`](./example/rust-deepseek-agent/src/models.json), [`src/config.rs`](./example/rust-deepseek-agent/src/config.rs), and [`src/main.rs`](./example/rust-deepseek-agent/src/main.rs)).
-
-In that session, a learner went from an empty `cargo new` project to a live async DeepSeek Chat Completions call—writing every line of Rust themselves across JSON config parsing, `SecretString` hygiene, module encapsulation, strongly typed wire structs, `trait LlmProvider`, and `tokio` + `reqwest` HTTP error handling.
-
----
-
-## Real Example 2 (Paper): Studying Haah's Thesis (§3.3 Topological Order & Exactness)
-
-Below is an actual learning session where a second-year PhD student used `/carbon-based-paper-distillation` to work through Chapter 3 of Jeongwan Haah's PhD thesis, *Lattice quantum codes and exotic topological phases of matter* (arXiv:1305.6973), picking up right after §3.2—replying mostly via rough plain text and voice-to-text while the AI typeset only their verified answers into `WORKBOOK.md`.
-
-### Phase 1: Living Study Map (`STUDY_PLAN.md`)
-
-Instead of summarizing Chapter 3, the mentor mapped the thesis's logical spine in `STUDY_PLAN.md`, sliced §3.3–§3.5 into 16 one-minute units, and paused to confirm scope (Chapter 3), workbook filename (`WORKBOOK.md`), and commutative-algebra familiarity:
-
-```markdown
-### Milestone 1: Topological Order & Exactness (§3.3, pp. 42–47)
-- [ ] **Unit 1** `[Object]` (§3.3, Def. 3.5): Interpret exactness ($\ker \epsilon = \mathrm{im}\,\sigma$) physically on the infinite lattice and check why it is invariant under Def. 3.2 equivalence.
-- [ ] **Unit 2** `[Object]` (§3.3, Def. 3.6–3.7, Eq. 3.1–3.2): Contrast topological order with *local* topological order ($\Pi_{A^b} O \Pi_{A^b} \propto \Pi_{A^b}$) for a Pauli operator $O$ supported on $A$.
-- [ ] **Unit 3** `[Idea]` (§3.3, Lemma 3.3.1, pp. 43–45): Explain why exactness $\iff$ local topological order, focusing on what Laurent-polynomial Gröbner bases (cone decomposition + degree-bounded division) buy in the $\Rightarrow$ proof.
-- [ ] **Unit 4** `[Object]` (§3.3, pp. 45–46): Define $I_k(M)$, matrix rank over a ring, and Krull dimension ($\dim R/I + \mathrm{codim}\,I = D$).
-- [ ] **Unit 5** `[Result]` (§3.3, Prop. 3.3.2 & Remark 3.2): Apply Buchsbaum–Eisenbud to deduce $\mathrm{rank}\,\sigma = q$, $t \ge q$, and $\mathrm{codim}\,I_q(\sigma) \ge 2$.
-```
-
-### Phase 2 & 3: One ~1-Minute Unit Per Turn (Review + Typesetting Loop)
-
-#### Unit 1 — Exactness of the Code Complex (§3.3, Def. 3.5)
-- **Learner's first verbal attempt:** *"The condition kernel of epsilon equals image of sigma means that there's no excitation."*
-- **Mentor holds off on writing to `WORKBOOK.md`:** Reinforces what's right ($\ker\epsilon =$ operators creating no excitations), but points out that $\mathrm{im}\,\sigma \subseteq \ker\epsilon$ already holds for *every* commuting Hamiltonian—exactness is the reverse inclusion $\ker\epsilon \subseteq \mathrm{im}\,\sigma$.
-- **Learner asks for a `hint`**, then refines to *"no logical operator."*
-- **Mentor sharpens two qualifiers** (*nontrivial* and *finitely supported / local*) and asks for the 1D Ising counterexample.
-- **Learner supplies the counterexample** (and self-corrects the translation factor on the fly): *"Z_i whose Pauli module matrix is $x^i (0,1)^T$."*
-- **Mentor approves**, typesets the verified answer in clean LaTeX into `WORKBOOK.md`, and marks Unit 1 `[x]`.
-
-#### Unit 2 — Topological Order vs. Local Topological Order (§3.3, Def. 3.6–3.7)
-- **Mentor starts with an explicit `Read first` pointer** (thesis pp. 42–43, Def. 3.6 through the paragraph below Def. 3.7).
-- **Learner's attempt:** Contrasts the two regions (whole lattice vs. $A^b$), but frames both as *commuting with* stabilizers rather than *being a product of* stabilizers—and explicitly asks **why** $\Pi_{A^b} O \Pi_{A^b} \propto \Pi_{A^b}$ forces $O$ to be a product of terms inside $A^b$.
-- **Mentor pauses advancement** to unpack the stabilizer-code basis change from §2.2 ($|0\rangle^{\otimes s}\otimes\mathcal{H}_{\text{remaining}}$): any Pauli acting nontrivially on $\mathcal{H}_{\text{remaining}}$ has both $+1$ and $-1$ eigenvalues, so acting as a scalar forces $O$ to be a product of the stabilizers defining the projector.
-- **Learner confirms it clicks** → mentor logs Unit 2 into `WORKBOOK.md` and marks it `[x]`.
-
-#### Unit 3 — Why Exactness $\iff$ Local Topological Order (§3.3, Lemma 3.3.1)
-- **Learner replies via voice-to-text:** Correctly diagnoses that exactness alone doesn't bound the exponents of $c_i$ in $v = \sum_i c_i \sigma_i$, whereas local topological order requires exponents bounded by $w + r$.
-- **Mentor gently corrects a voice-to-text slip** and guides a quick 2-step check: (A) Gröbner division peels off outermost terms toward the origin so quotient degrees stay $\le \deg_{\mathrm{abs}}(v) \le r$, and (B) rewriting Gröbner basis elements back into columns of $\sigma$ adds a fixed constant $w$ because the basis depends solely on $\sigma$.
-- **Mentor typesets Unit 3 into `WORKBOOK.md`** and advances to Unit 4.
-
-### Resulting `WORKBOOK.md` Excerpt (Typeset Only After Approval)
-
-```markdown
-#### Unit 1: Exactness of the Code Complex (§3.3, Def. 3.5)
-- **Question:** What does $\ker \epsilon = \mathrm{im}\,\sigma$ mean physically on the infinite lattice, and why does the 1D Ising model fail exactness?
-- **Answer:**
-  - Since $\ker \epsilon$ consists of finitely supported Pauli operators creating no excitations and $\mathrm{im}\,\sigma$ is the stabilizer module, $\ker \epsilon = \mathrm{im}\,\sigma$ means there are **no nontrivial local (finitely supported) logical operators**.
-  - For the 1D Ising model ($\sigma = \begin{pmatrix} 0 \\ 1+x \end{pmatrix}$, $\epsilon = \begin{pmatrix} 1+\bar{x} & 0 \end{pmatrix}$), the single-site operator $Z_i$, represented by $v = x^i \begin{pmatrix} 0 \\ 1 \end{pmatrix} \in P$, satisfies $\epsilon(v) = 0$ but $v \notin \mathrm{im}\,\sigma$ (since $x^i$ is not divisible by $1+x$ in $\mathbb{F}_2[x,\bar{x}]$). Thus $v \in \ker\epsilon \setminus \mathrm{im}\,\sigma$, so the 1D Ising model is not exact.
-```
+- **Coding:** [Building a Rust DeepSeek Agent Client from Scratch](./example/rust-deepseek-agent/CONVERSATION.md)
+- **Paper:** Coming soon. (Carbon based model need a `\compact` sleep.)

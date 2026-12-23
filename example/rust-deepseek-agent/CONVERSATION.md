@@ -1,7 +1,9 @@
 # Distillation Transcript: Building a Rust DeepSeek Agent Client
 
-> An edited, real conversation transcript demonstrating [`carbon-based-model-distillation`](https://github.com/) in action.  
-> Every line of Rust was written by the learner; the AI acted strictly as a senior-engineer mentor—assigning one unit per turn, answering *"why?"* questions, and reviewing real files without editing code.
+> **Cold-start benchmark:** **2 hours**, **zero prior Rust pretraining** (literally never learned Rust before).  
+> Starting from an empty `cargo new` repo, a silicon teacher distilled Rust's ownership, `serde`, traits, and `tokio` async straight into a carbon-based model's biological weights—one atomic unit at a time, without ever overflowing the human context window.
+>
+> Below is the real, compacted conversation transcript showing [`carbon-based-model-distillation`](../../carbon-based-model-distillation/SKILL.md) in action and how the learning actually happened turn by turn. Every line of Rust was written by the learner; the AI acted strictly as a senior-engineer mentor—assigning one unit per turn, answering *"why?"* questions, and reviewing real files without touching the code.
 
 ---
 
