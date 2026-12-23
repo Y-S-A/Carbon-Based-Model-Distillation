@@ -6,7 +6,7 @@ AI can distillate other ai, we as 18b carbon based neural network models, can di
 
 ## What Is This?
 
-**Carbon-Based Model Distillation** is a collection of AI agent skills that flip the usual AI workflow—instead of watching an AI NTR your code or summarize papers you forget five minutes later, you distill its mental models, derivations, and intuition directly into your own head, one atomic unit at a time.
+**Carbon-Based Model Distillation** is a collection of AI agent skills that flip the usual AI workflow—instead of watching an AI NTR your code or summarize papers you forget five minutes later, you distill its mental models, derivations, and intuition directly into your own head, one atomic unit at a time. Some may ask if it is still worth it to learn anything since ai can do anything. Well, idk, but still good to learn new things.
 
 **Why atomic units work so well for a carbon-based model (you):**
 1. **Easy to finish → real fulfillment:** Each unit is small enough to complete in one sitting, turning heavy engineering or math into a game-like progression loop with a steady sense of achievement.
