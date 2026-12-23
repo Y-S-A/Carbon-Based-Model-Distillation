@@ -1,5 +1,7 @@
 # Carbon-Based-Model-Distillation
 
+English | [中文](./README.zh-CN.md)
+
 AI can distillate other ai, we as 18b carbon based neural network models, can distillate them as well.
 
 ## What Is This?
@@ -27,7 +29,8 @@ Carbon-Based-Model-Distillation/
 │   └── SKILL.md          # 1-minute atomic-unit physics & math paper mentor
 ├── example/
 │   └── rust-deepseek-agent/  # Full end-to-end code learning distillation example
-└── README.md
+├── README.md
+└── README.zh-CN.md
 ```
 
 ## Installation & Usage
