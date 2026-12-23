@@ -50,6 +50,7 @@ Every item in `STUDY_PLAN.md` must be sliced down to **one irreducible cognitive
 1. Assign **strictly ONE** atomic unit per turn. Never batch multiple questions or derivation steps into a single turn.
 2. Mark that unit `[~]` in `STUDY_PLAN.md`.
 3. Present the assignment clearly without giving away the answer:
+   - **Read first:** Cleanly state the exact part of the paper to read before attempting the question (section, page numbers, specific definitions/lemmas/equations/figures, or paragraph range).
    - **Where it sits:** Connect this unit to the dependency spine in `STUDY_PLAN.md` and cite the exact section, equation, or figure in the paper.
    - **The 1-minute question:** One crisp, concrete active prompt (derive 1 line, test 1 limit, evaluate 1 toy case, explain 1 hypothesis, or interpret 1 term). Remind the user they can reply in rough plain text, voice, or scratch-paper photo.
    - **Invariants & sanity checks:** Concrete rules their answer must satisfy (units/dimensions, symmetries, sign, domain, known limit).
