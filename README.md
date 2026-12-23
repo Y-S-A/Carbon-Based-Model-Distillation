@@ -1,10 +1,10 @@
 # Carbon-Based-Model-Distillation
 
-AI can distillate other ai, we as 18b carbon based model, can distillate them as well.
+AI can distillate other ai, we as 18b carbon based neural network models, can distillate them as well.
 
 ## What Is This?
 
-**Carbon-Based Model Distillation** is a collection of AI agent skills that flip the usual AI workflow—instead of watching an AI generate code or summarize papers you forget five minutes later, you distill its mental models, derivations, and intuition directly into your own head, one atomic unit at a time.
+**Carbon-Based Model Distillation** is a collection of AI agent skills that flip the usual AI workflow—instead of watching an AI NTR your code or summarize papers you forget five minutes later, you distill its mental models, derivations, and intuition directly into your own head, one atomic unit at a time.
 
 **Why atomic units work so well for a carbon-based model (you):**
 1. **Easy to finish → real fulfillment:** Each unit is small enough to complete in one sitting, turning heavy engineering or math into a game-like progression loop with a steady sense of achievement.
@@ -15,7 +15,7 @@ This repository contains two skills:
 | Skill | Focus | How It Works |
 | --- | --- | --- |
 | [`carbon-based-model-distillation`](./carbon-based-model-distillation/SKILL.md) | **Coding & Engineering** | AI maintains `PLAN.md` only. You write every line of code—one config step, struct, or function per turn—and the AI reviews your real files without editing them. |
-| [`carbon-based-paper-distillation`](./carbon-based-paper-distillation/SKILL.md) | **Physics & Math Papers** | AI maps the paper's logical spine in `STUDY_PLAN.md` and slices it into ~1-minute atomic units (`[Object]`, `[Regime]`, `[Step]`, `[Limit]`, `[Idea]`, `[Result]`). You answer in rough chat text, voice, or scratch-paper photos; only after approval does the AI typeset your verified reasoning in clean Markdown/LaTeX into `WORKBOOK.md`. |
+| [`carbon-based-paper-distillation`](./carbon-based-paper-distillation/SKILL.md) | **Physics & Math Papers** | AI maps the paper's logical spine in `STUDY_PLAN.md` and slices it into ~1-minute atomic units (`[Object]`, `[Regime]`, `[Step]`, `[Limit]`, `[Idea]`, `[Result]`). You answer in rough chat text, voice, or scratch-paper photos; only after approval does the AI typeset your verified reasoning in clean Markdown/LaTeX into `WORKBOOK.md`. After the whole process, your `WORKBOOK.md` will become an ai generated notebook that you will actually read. |
 
 ## Repository Structure
 
