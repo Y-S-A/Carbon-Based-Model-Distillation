@@ -4,36 +4,68 @@ AI can distillate other ai, we as 18b carbon based model, can distillate them as
 
 ## What Is This?
 
-**Carbon-Based Model Distillation** is an AI agent skill (`SKILL.md`) that flips the usual AI coding workflow:
+**Carbon-Based Model Distillation** is a collection of AI agent skills that flip the usual AI workflow—instead of watching an AI generate code or summarize papers you forget five minutes later, you distill its mental models, derivations, and intuition directly into your own head, one atomic unit at a time.
 
-- **The AI never writes code for you.** It only maintains `PLAN.md` (the blueprint and checklist).
-- **You write every line of code**—one struct, config step, or function at a time.
-- **The AI acts as a senior-engineer mentor:** it explains the *why*, introduces one concept/idiom per step, reviews your real files, catches bugs and type mismatches with clear reasoning, and gates progress until you fix them yourself.
+This repository contains two skills:
 
-Instead of watching an AI generate code you forget five minutes later, you distill its architecture, idioms, and debugging intuition directly into your own head.
+| Skill | Focus | How It Works |
+| --- | --- | --- |
+| [`carbon-based-model-distillation`](./carbon-based-model-distillation/SKILL.md) | **Coding & Engineering** | AI maintains `PLAN.md` only. You write every line of code—one config step, struct, or function per turn—and the AI reviews your real files without editing them. |
+| [`carbon-based-paper-distillation`](./carbon-based-paper-distillation/SKILL.md) | **Physics & Math Papers** | AI maps the paper's logical spine in `STUDY_PLAN.md` and slices it into ~1-minute atomic units (`[Object]`, `[Regime]`, `[Step]`, `[Limit]`, `[Idea]`, `[Result]`). You answer in rough chat text, voice, or scratch-paper photos; only after approval does the AI typeset your verified reasoning in clean Markdown/LaTeX into `WORKBOOK.md`. |
+
+## Repository Structure
+
+```text
+Carbon-Based-Model-Distillation/
+├── carbon-based-model-distillation/
+│   └── SKILL.md          # Strict human-writes-all-code mentor
+├── carbon-based-paper-distillation/
+│   └── SKILL.md          # 1-minute atomic-unit physics & math paper mentor
+└── README.md
+```
 
 ## Installation & Usage
 
-Copy [`SKILL.md`](./SKILL.md) into your agent's skills directory:
+Copy either (or both) skill folders into your agent's skills directory:
 
-- **Global:** `~/.agents/skills/carbon-based-model-distillation/SKILL.md`
-- **Per-project:** `.agents/skills/carbon-based-model-distillation/SKILL.md`
+- **Global:**
+  - `~/.agents/skills/carbon-based-model-distillation/SKILL.md`
+  - `~/.agents/skills/carbon-based-paper-distillation/SKILL.md`
+- **Per-project:**
+  - `.agents/skills/carbon-based-model-distillation/SKILL.md`
+  - `.agents/skills/carbon-based-paper-distillation/SKILL.md`
 
-Then invoke it in chat:
+Then invoke a skill in chat:
 
 ```text
 /carbon-based-model-distillation I want to learn to write a Rust agent starting with parsing models.json into structs.
 ```
 
+```text
+/carbon-based-paper-distillation Walk me through Section 2 of this paper one 1-minute unit at a time.
+```
+
 ### Interactive Commands
 
+#### Shared Commands
 | Command | What it does |
 | --- | --- |
-| `check` / `done` | Mentor reads your file(s) and reviews the current unit |
-| `next` / `ok` | Approve `PLAN.md` or move to the next unit |
-| `hint` | Get one extra nudge without spoiling the full solution |
-| `explain ...` / `why ...` | Deep dive into a concept or tradeoff without advancing |
+| `check` / `done` | Review your current unit (code file or paper answer) |
+| `next` / `ok` | Approve the plan (`PLAN.md` / `STUDY_PLAN.md`) or move to the next unit |
+| `hint` | Get one extra nudge without spoiling the answer |
+| `explain ...` / `why ...` | Deep dive into a concept, notation, or tradeoff without advancing |
+
+#### Coding-Specific (`carbon-based-model-distillation`)
+| Command | What it does |
+| --- | --- |
 | `trace` | Dry-run your code step-by-step on a concrete input |
+
+#### Paper-Specific (`carbon-based-paper-distillation`)
+| Command | What it does |
+| --- | --- |
+| `toy` | Shrink the current unit to a minimal concrete example (e.g., 1D, $N=2$, small numbers) |
+| `limit` | Sanity-check the current equation in an extreme physical or mathematical limit |
+| `zoom in` / `zoom out` | Split a hard step into smaller 1-minute sub-questions, or skip routine algebra you already know |
 
 ---
 
