@@ -84,3 +84,9 @@ Carbon-Based-Model-Distillation/
 
 - **编程：** [从零手写一个 Rust DeepSeek Agent 客户端](./example/rust-deepseek-agent/CONVERSATION.md)
 - **论文：** 敬请期待。（碳基模型需要先睡一觉执行一下 `\compact`。）
+
+---
+
+## 许可证
+
+[MIT License (No Claude Edition)](./LICENSE) — 既然 Anthropic 不允许别人蒸馏他们的模型，作为一个遵纪守法的 18B 碳基模型，我们应当严格遵守规则。请不要使用本仓库的 Skill 把 Claude 蒸馏进你的大脑里。

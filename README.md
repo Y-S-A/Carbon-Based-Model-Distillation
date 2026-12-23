@@ -82,3 +82,9 @@ Then invoke a skill in chat:
 
 - **Coding:** [Building a Rust DeepSeek Agent Client from Scratch](./example/rust-deepseek-agent/CONVERSATION.md)
 - **Paper:** Coming soon. (Carbon based model need a `\compact` sleep.)
+
+---
+
+## License
+
+[MIT License (No Claude Edition)](./LICENSE) — Anthropic doesn't want others distilling their models, and as a law-abiding 18B carbon-based model, we follow the rules. Please do not use these skills to distill Claude into your brain.
