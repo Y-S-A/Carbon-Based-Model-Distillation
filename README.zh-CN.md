@@ -28,7 +28,8 @@ Carbon-Based-Model-Distillation/
 ├── carbon-based-paper-distillation/
 │   └── SKILL.md          # 1 分钟原子单元物理/数学论文导师模式
 ├── example/
-│   └── rust-deepseek-agent/  # 完整的端到端编程学习蒸馏示例
+│   ├── rust-deepseek-agent/  # 完整的端到端编程学习蒸馏示例
+│   └── haah-cubic-code-ch3/  # 物理与数学论文蒸馏示例（Haah 博士论文第 3 章）
 ├── README.md
 └── README.zh-CN.md
 ```
@@ -83,7 +84,7 @@ Carbon-Based-Model-Distillation/
 ## 真实案例
 
 - **编程：** [从零手写一个 Rust DeepSeek Agent 客户端](./example/rust-deepseek-agent/CONVERSATION.md)
-- **论文：** 敬请期待。（碳基模型需要先睡一觉执行一下 `\compact`。）
+- **论文：** [精读 Haah 博士论文第 3 章——格点量子码的代数表述](./example/haah-cubic-code-ch3/CONVERSATION.md)（[`STUDY_PLAN.md`](./example/haah-cubic-code-ch3/STUDY_PLAN.md) · [`WORKBOOK.md`](./example/haah-cubic-code-ch3/WORKBOOK.md)）
 
 ---
 

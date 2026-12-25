@@ -28,7 +28,8 @@ Carbon-Based-Model-Distillation/
 ├── carbon-based-paper-distillation/
 │   └── SKILL.md          # 1-minute atomic-unit physics & math paper mentor
 ├── example/
-│   └── rust-deepseek-agent/  # Full end-to-end code learning distillation example
+│   ├── rust-deepseek-agent/  # Full end-to-end code learning distillation example
+│   └── haah-cubic-code-ch3/  # Physics & math paper distillation example (Haah's thesis, Ch. 3)
 ├── README.md
 └── README.zh-CN.md
 ```
@@ -81,7 +82,7 @@ Then invoke a skill in chat:
 ## Real Examples
 
 - **Coding:** [Building a Rust DeepSeek Agent Client from Scratch](./example/rust-deepseek-agent/CONVERSATION.md)
-- **Paper:** Coming soon. (Carbon based model need a `\compact` sleep.)
+- **Paper:** [Reading a Paper](./example/haah-cubic-code-ch3/CONVERSATION.md) ([`STUDY_PLAN.md`](./example/haah-cubic-code-ch3/STUDY_PLAN.md) · [`WORKBOOK.md`](./example/haah-cubic-code-ch3/WORKBOOK.md))
 
 ---
 
